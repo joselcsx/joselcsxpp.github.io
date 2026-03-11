@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>júlia❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(#ff9ccf,#fa76b1);
+    color:#333;
+    text-align:center;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:30px;
+}
+
+h1{
+    color:#ff2f87;
+    font-size:48px;
+}
+
+.heart{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.texto{
+    font-size:18px;
+    line-height:1.6;
+}
+
+.fotos{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:30px 0;
+}
+
+.fotos img{
+    width:160px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.mensagem{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    font-size:17px;
+}
+
+footer{
+    margin-top:30px;
+    font-weight:bold;
+    color:#ff2f87;
+}
+/* corações */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    font-size:20px;
+    animation: subir 6s linear infinite;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+.botao {
+            padding: 15px 30px;
+            background-color: #f7c4e0;
+            color: white;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px; /* Bordas arredondadas */
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .botao:hover {
+            background-color: #d697bc; /* Cor ao passar o mouse */
+        }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Julia Melo</h1>
+<div class="heart">❤️</div>
+
+<p class="texto">
+Hoje eu queria lhe dizer que eu lhe amo muito mesmo.
+Você se tornou uma pessoa que é muito especial na minha vida, e sem duvidas nenhuma eu posso afirma que dopes que eu te conheci, eu comecei a olha o mundo de uma maneira deferente de antes.
+</p>
+
+<div class="fotos">
+<img src="IMG_E0347.JPG">
+<img src="IMG_E0349.JPG">
+<img src="IMG_E0348.JPG">
+</div>
+
+<div class="mensagem">
+<p>
+Minha princesa, eu agradeço todo dia por ter você na minha vida, eu acho que o senhor já ta cansado de tanto ouvi eu planejando meu futuro ao seu lado, cada detalhe eu penso com muito carinho, já fico ansioso em poder viver oque eu sempre imaginei ao seu lado.
+</p>
+
+<p>
+Muito obrigado por está vivendo cada dia ao meu lado, eu sou muito grato por isso!!
+</p>
+
+<p>
+Eu te amo além do que uma pessoa pode amar outra pessoa!!!❤️❤️ 
+</p>
+
+</div>
+
+<div class="fotos">
+    <img src="IMG_E0350.JPG">
+    <img src="IMG_E0351.JPG">
+    <img src="IMG_E0352.JPG">
+    </div>
+
+    <p class="texto">
+        Eu quero que você nunca se esqueça <span style="color: #ff2f87;">Júlia</span>, que independente das brigas que a gente tiver, dos dias difíceis ou dos estresses, eu vou sempre está com você, pq eu n quero amar vc so nos dias leves e felizes.Pq quando eu escolhi te amar, eu n escolhi te amar so nas coisas boas, mas sim quando você estiver triste, estressada,chata e outras coisas.
+        </p>
+
+    <p class="texto">
+        Eu te amo em várias línguas
+        </p>
+    <p>Inglês: I love you</p>
+    <p>Russo: Я тебя люблю (Ya tebia lyublyu)</p>
+    <p>Francês: Je t'aime</p>
+    <p>Italiano: Ti amo</p>
+    <p>Turco: Seni seviyorum</p>
+    <p>Árabe: أحبك (Uhibbuk)</p>
+    <p>Espanhol: Te quiero / Te amo</p>
+    
+    <p class="texto">
+        Eu poderia escrever todas as línguas aqui, mas a coragem morreu ksks (to brincando), mas eu procurei muito mesmo, mas eu n achei nenhuma lígua que possa explica o quanto eu te amo!!!
+        </p>
+        <div class="fotos">
+            <img src="IMG_E0353.JPG">
+            <img src="IMG_E0354.JPG">
+            <img src="IMG_E0355.JPG">
+            </div>
+    <p class="texto">
+        E para encerrar essa pequena homenagem. Você sempre vai ser especial no meu coração, independente de qualquer situação que eu tiver, e eu espero muito, de coração, que possar viver cada sonho meu e seu lado a lado. Eu te amo muito minha <span style="color: #ff2f87;">Júlia</span>!!!❤️❤️
+        </p>
+<footer>
+Obrigado por ser minha PRINCESA 💕
+</footer>
+<br>
+<br>
+    <a class="botao" href="5.html">Clique aqui!❤️</a>
+<script>
+
+    /* criar corações flutuando */
+    function criarCoracao(){
+    
+        const heart = document.createElement("div")
+        heart.classList.add("heart")
+        heart.innerHTML = "❤️"
+    
+        heart.style.left = Math.random() * 100 + "vw"
+        heart.style.fontSize = (Math.random()*20+15)+"px"
+        heart.style.animationDuration = (Math.random()*3+3)+"s"
+    
+        document.body.appendChild(heart)
+    
+        setTimeout(()=>{
+            heart.remove()
+        },6000)
+    }
+    
+    setInterval(criarCoracao,300)
+    
+    </script>
+
+</div>
+
+</body>
+</html>

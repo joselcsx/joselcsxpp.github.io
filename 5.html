@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>júlia❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(#ff9ccf,#fa76b1);
+    color:#333;
+    text-align:center;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    padding:30px;
+}
+
+h1{
+    color:#ff2f87;
+    font-size:48px;
+}
+
+.heart{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.texto{
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* corações */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    font-size:20px;
+    animation: subir 6s linear infinite;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>bíblia</h1>
+<div class="heart">❤️</div>
+
+<p class="texto">
+Versículos que me lembra você
+</p>
+<p>1 Coríntios: 13.4</p>
+<p>Provérbios 31</p>
+<p>Gênesis 2.18</p>
+<p>Mateus 19.6</p>
+<p>Colossenses 3.4</p>
+<p>Filipenses 1.3</p>
+<p>Cânticos 4.7</p>
+
+<script>
+
+    /* criar corações flutuando */
+    function criarCoracao(){
+    
+        const heart = document.createElement("div")
+        heart.classList.add("heart")
+        heart.innerHTML = "❤️"
+    
+        heart.style.left = Math.random() * 100 + "vw"
+        heart.style.fontSize = (Math.random()*20+15)+"px"
+        heart.style.animationDuration = (Math.random()*3+3)+"s"
+    
+        document.body.appendChild(heart)
+    
+        setTimeout(()=>{
+            heart.remove()
+        },6000)
+    }
+    
+    setInterval(criarCoracao,300)
+    
+    </script>
+
+
+</body>
+</html>

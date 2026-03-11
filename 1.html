@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>júlia❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(#ff9ccf,#fa76b1);
+}
+
+.login-container{
+    background:#fff;
+    padding:40px;
+    border-radius:10px;
+    width:320px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.login-container h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.input-group input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    background:#4facfe;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2f8cff;
+}
+
+#mensagem{
+    margin-top:15px;
+    text-align:center;
+    font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+    <h2>Login</h2>
+
+    <div class="input-group">
+        <label>Usuário</label>
+        <input type="text" id="usuario">
+    </div>
+
+    <div class="input-group">
+        <label>Senha</label>
+        <input type="password" id="senha">
+    </div>
+
+    <button onclick="login()">Entrar</button>
+
+    <p id="mensagem"></p>
+</div>
+
+<script>
+    function login(){
+        const usuario = document.getElementById("usuario").value;
+        const senha = document.getElementById("senha").value;
+    
+        if(usuario === "amordavidadejose" && senha === "09082010"){
+            
+            document.getElementById("mensagem").style.color="green";
+            document.getElementById("mensagem").innerText="Login realizado com sucesso!";
+    
+            // esperar 1 segundo e ir para outra página
+            setTimeout(function(){
+                window.location.href = "2.html";
+            },1000);
+    
+        } else {
+            document.getElementById("mensagem").style.color="red";
+            document.getElementById("mensagem").innerText="Usuário ou senha incorretos!";
+        }
+    }
+    </script>
+    
+
+</body>
+</html>
